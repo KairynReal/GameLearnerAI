@@ -1,5 +1,5 @@
-mss>=9.0.1
-opencv-python>=4.8.0
-numpy>=1.24.0
-pydirectinput>=1.0.4
-pyinstaller>=6.3.0
+numpy>=1.26,<3
+opencv-python>=4.8,<5
+mss>=9,<11
+pydirectinput>=1.0,<2
+pyinstaller>=6,<7
